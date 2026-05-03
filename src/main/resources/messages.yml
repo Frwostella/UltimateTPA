@@ -1,0 +1,44 @@
+messages:
+  only-players: "&cOnly players can use this command."
+  no-permission: "&cYou do not have permission."
+  reload: "&aUltimateTPA has been reloaded."
+
+  player-not-found: "&cPlayer &e{player}&c is not online."
+  self-request: "&cYou cannot send a TPA request to yourself."
+
+  tpa-usage: "&cUsage: /tpa <player>"
+  tpahere-usage: "&cUsage: /tpahere <player>"
+
+  tpa-disabled: "&cThat player is not accepting TPA requests."
+  tpahere-disabled: "&cThat player is not accepting TPAHere requests."
+
+  already-requested: "&cYou already sent a teleport request to &e{target}&c."
+
+  request-sent: "&7Teleport request sent to &b{target}&7."
+  request-received: "&b{sender} &7sent you a teleport request."
+  tpahere-sent: "&7TPAHere request sent to &b{target}&7."
+  tpahere-received: "&b{sender} &7wants you to teleport to them."
+
+  click-accept: "&a[CLICK TO ACCEPT]"
+  accept-command-text: " &7or type &b/tpaccept {sender}"
+  no-request: "&cYou do not have a pending teleport request."
+
+  request-expired-sender: "&cYour teleport request to &e{target}&c expired."
+  request-expired-target: "&cTeleport request from &e{sender}&c expired."
+
+  accepted-sender: "&a{target} accepted your teleport request."
+  accepted-target: "&aYou accepted {sender}'s teleport request."
+  denied-sender: "&c{target} denied your teleport request."
+  denied-target: "&cYou denied {sender}'s teleport request."
+
+  countdown: "&7Teleporting in &b{seconds}&7..."
+  teleporting: "&aTeleporting..."
+  moved-cancel: "&cTeleport cancelled because you moved."
+
+  tpauto-on: "&aTPAuto enabled."
+  tpauto-off: "&cTPAuto disabled."
+
+  setting-tpa-on: "&aTPA requests enabled."
+  setting-tpa-off: "&cTPA requests disabled."
+  setting-tpahere-on: "&aTPAHere requests enabled."
+  setting-tpahere-off: "&cTPAHere requests disabled."

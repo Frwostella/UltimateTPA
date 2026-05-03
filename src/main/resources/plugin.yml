@@ -1,0 +1,33 @@
+name: UltimateTPA
+version: '1.0.0'
+main: jre.frwostella.ultimateTPA.UltimateTPA
+api-version: '1.21'
+author: Frwostella
+
+commands:
+  tpa:
+    description: Send a teleport request.
+    usage: /tpa <player>
+  tpahere:
+    description: Ask a player to teleport to you.
+    usage: /tpahere <player>
+  tpaccept:
+    description: Accept a teleport request.
+    usage: /tpaccept [player]
+  tpdeny:
+    description: Deny a teleport request.
+    usage: /tpdeny [player]
+  tpauto:
+    description: Toggle automatic TPA accepting.
+    usage: /tpauto
+  tpasettings:
+    description: Open TPA settings GUI.
+    usage: /tpasettings
+  tpareload:
+    description: Reload UltimateTPA.
+    usage: /tpareload
+    permission: ultimatetpa.reload
+
+permissions:
+  ultimatetpa.reload:
+    default: op

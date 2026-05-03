@@ -1,0 +1,40 @@
+teleport:
+  request-timeout-seconds: 60
+  teleport-delay-seconds: 5
+  cancel-on-move: true
+
+gui:
+  settings-title: "&8UltimateTPA Settings"
+
+sounds:
+  enabled: true
+
+  request-sent:
+    sound: entity.experience_orb.pickup
+    volume: 1.5
+    pitch: 1.5
+
+  request-received:
+    sound: block.note_block.chime
+    volume: 1.5
+    pitch: 1.5
+
+  button-click:
+    sound: ui.button.click
+    volume: 0.8
+    pitch: 1.2
+
+  countdown-tick:
+    sound: block.note_block.pling
+    volume: 0.8
+    pitch: 1.8
+
+  teleport-complete:
+    sound: entity.enderman.teleport
+    volume: 1.0
+    pitch: 1.0
+
+  teleport-cancel:
+    sound: block.note_block.bass
+    volume: 1.0
+    pitch: 0.8
